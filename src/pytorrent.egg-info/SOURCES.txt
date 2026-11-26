@@ -1,0 +1,8 @@
+pyproject.toml
+src/pytorrent/__init__.py
+src/pytorrent/bencode.py
+src/pytorrent.egg-info/PKG-INFO
+src/pytorrent.egg-info/SOURCES.txt
+src/pytorrent.egg-info/dependency_links.txt
+src/pytorrent.egg-info/top_level.txt
+tests/test_bencode.py
